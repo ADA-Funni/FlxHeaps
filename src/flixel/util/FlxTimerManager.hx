@@ -1,6 +1,6 @@
 package flixel.util;
 
-class FlxTimerManager extends FlxObject {
+class FlxTimerManager extends FlxTypedBasic<FlxTimer> {
 	public function new() {
 	    super();
 	}

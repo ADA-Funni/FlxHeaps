@@ -2,3 +2,6 @@ build.hxml
 
 -hl main.hl
 -D hl_ver=1.16.0
+
+-lib hldx
+-lib hlminiaudio

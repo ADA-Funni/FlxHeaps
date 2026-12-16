@@ -4,6 +4,8 @@ class FlxG {
     public static var game:FlxGame;
     public static var state:FlxState;
 
+    // TODO: Add FlxSignal in here
+
     public static function switchState(s:FlxState) {
         state?.destroy();
 

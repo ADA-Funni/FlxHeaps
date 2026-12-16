@@ -1,5 +1,6 @@
 package flixel.util;
 
+// TODO: Add proper timers
 class FlxTimer {
     public var manager:FlxTimerManager;
 

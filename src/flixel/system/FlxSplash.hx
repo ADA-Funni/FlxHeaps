@@ -19,15 +19,19 @@ class FlxSplash extends FlxState {
 
         _functions = [drawGreen, drawYellow, drawRed, drawBlue, drawLightBlue];
 
+		// TODO: Add Flixel wrapper for Graphics
         _gfx = new Graphics(s2d);
         _gfx.x = 500;
         _gfx.y = 250;
 
+		// TODO: Add FlxText using some font conversion library for bitmap fonts
         textField = new Text(Res.flixel.nokiafc22.toFont(), s2d);
         textField.text = "HaxeFlixel";
         textField.font.resizeTo(16);
         textField.textAlign = Center;
 
+		// TODO: Add FlxSound to prevent me adding this bullshit.
+		#if hlminiaudio
         var buffer = Res.flixel.intro.flixel;
         var group = new miniaudio.Miniaudio.SoundGroup();
         var sound = buffer.getStreamSound(group);
@@ -38,6 +42,9 @@ class FlxSplash extends FlxState {
             group.dispose();
             buffer.dispose();
         });
+		#else
+		Res.flixel.intro.flixel.play();
+		#end
 
         for (i in 0... _times.length) {
             prepareTimer(_times[i]);

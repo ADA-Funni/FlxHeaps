@@ -1,6 +1,6 @@
 package flixel.tweens;
 
-class FlxTweenManager extends FlxObject {
+class FlxTweenManager extends FlxTypedBasic<FlxTween> {
 	public function new() {
 	    super();
 	}

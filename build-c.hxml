@@ -2,5 +2,7 @@ build.hxml
 
 -hl out/main.c
 -D hl_ver=1.16.0
-
 -D hlgen.makefile=hxcpp
+
+-lib hldx
+-lib hlminiaudio

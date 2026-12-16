@@ -4,7 +4,9 @@ import flixel.util.FlxTimerManager;
 import flixel.tweens.FlxTweenManager;
 import hxd.SceneEvents.InteractiveScene;
 import flixel.FlxG;
+#if hlminiaudio
 import miniaudio.Miniaudio;
+#end
 import hxd.App;
 
 class FlxGame extends App {
@@ -33,7 +35,9 @@ class FlxGame extends App {
 
     override function setup() {
         var initDone = false;
+        #if hlminiaudio
         Miniaudio.init();
+        #end
 		engine.onReady = @:privateAccess App.staticHandler;
 		engine.onContextLost = onContextLost;
 		engine.onResized = function() {
@@ -112,7 +116,10 @@ class FlxGame extends App {
 		if( s2d != null ) s2d.setElapsedTime(dt);
 		if( s3d != null ) s3d.setElapsedTime(dt);
 		engine.render(this);
+
+        #if hlminiaudio
         Miniaudio.update();
+        #end
     }
 
     override function update(dt:Float) {

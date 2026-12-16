@@ -5,5 +5,3 @@
 -D windowSize=1280x720
 
 -lib heaps
--lib hldx
--lib hlminiaudio
