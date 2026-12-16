@@ -1,0 +1,20 @@
+[
+  {
+    "label": "HashLink (VM)",
+    "adapter": "Haxe",
+    "request": "launch",
+    "hxml": "build-vm.hxml"
+  },
+  {
+    "label": "HashLink (C)",
+    "adapter": "Haxe",
+    "request": "launch",
+    "hxml": "build-c.hxml"
+  },
+  {
+    "label": "JavaScript",
+    "adapter": "Haxe",
+    "request": "launch",
+    "hxml": "build-js.hxml"
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "dependencies": [
+    {
+      "name": "heaps",
+      "type": "git",
+      "ref": "master",
+      "url": "https://github.com/HeapsIO/heaps"
+    },
+    {
+      "name": "format",
+      "type": "git",
+      "ref": "master",
+      "url": "https://github.com/HaxeFoundation/format"
+    },
+    {
+      "name": "hashlink",
+      "type": "git",
+      "ref": "master",
+      "url": "https://github.com/HaxeFoundation/hashlink",
+      "dir": "other/haxelib"
+    },
+    {
+      "name": "hlvk",
+      "type": "dev",
+      "path": ".haxelib/hashlink/git/libs/vulkan"
+    },
+    {
+      "name": "hlopenal",
+      "type": "dev",
+      "path": ".haxelib/hashlink/git/libs/openal"
+    },
+    {
+      "name": "hldx",
+      "type": "dev",
+      "path": ".haxelib/hashlink/git/libs/directx"
+    },
+    {
+      "name": "hlsdl",
+      "type": "dev",
+      "path": ".haxelib/hashlink/git/libs/sdl"
+    },
+    {
+      "name": "hxcpp",
+      "type": "git",
+      "ref": "master",
+      "url": "https://github.com/HaxeFoundation/hxcpp"
+    },
+    {
+      "name": "hlminiaudio",
+      "type": "git",
+      "ref": "main",
+      "url": "https://github.com/dtwotwo/hlminiaudio"
+    }
+  ]
+}

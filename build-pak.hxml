@@ -1,0 +1,4 @@
+-hl hxd.fmt.pak.Build.hl
+-lib heaps
+-main hxd.fmt.pak.Build
+--cmd hl hxd.fmt.pak.Build.hl
